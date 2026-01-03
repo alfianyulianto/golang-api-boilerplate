@@ -1,4 +1,5 @@
-./.idea
-./config.json
-./uploads
-note.txt
+.idea/
+application.log
+config.json
+uploads/
+go.sum
